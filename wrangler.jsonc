@@ -1,7 +1,7 @@
 {
   "name": "abnetpro-site",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./public", "html_handling": "none" },
+  "assets": { "directory": "./public" },
   "routes": [
     { "pattern": "abnetpro.fr", "custom_domain": true },
     { "pattern": "www.abnetpro.fr", "custom_domain": true }
